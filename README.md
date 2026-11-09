@@ -88,4 +88,4 @@ The data include plant IDs, acquisition dates, frame indices, time records, and 
 
 The data are publicly accessible through this [GitHub repository](https://github.com/doudou1314520/RGB-and-thermal-infrared-registered-image-dataset-of-apple-seedlings). Image and point-cloud files are stored using Git LFS. Clone the repository with Git and Git LFS installed, then run `git lfs pull` to retrieve the complete data files.
 
-To request the program source code, please contact [doudou872h@gmail.com](mailto:doudou872h@gmail.com).
+The code is under active development and continuous optimization. To request the source code, please contact [doudouut872h@gmail.com](mailto:doudouut872h@gmail.com).
