@@ -17,8 +17,16 @@ samples/2026-07-13/<plant_id>/
     <plant_id>_thermal_point_cloud.ply
     point_cloud_metadata.json
 samples.csv                    Plant-level inventory and point counts
+supplementary/
+  Supplementary_Table_S1_COMPAG-D-26-09565R1.xlsx   Paired reference temperature records (210 locations)
+  Supplementary_Tables_S2_COMPAG-D-26-09565R1.docx  Plant-level sampled-leaf Dice for eight methods (14 plants)
 checksums.sha256               SHA-256 checksums for released files
-```
+`
+
+### Supplementary tables
+
+- [Supplementary Table S1](supplementary/Supplementary_Table_S1_COMPAG-D-26-09565R1.xlsx): Complete 210 paired reference temperature measurements and TCLW predictions across 14 held-out plants (42 image pairs).
+- [Supplementary Table S2](supplementary/Supplementary_Tables_S2_COMPAG-D-26-09565R1.docx): Per-plant sampled-leaf Dice scores and valid/candidate leaf counts (80/84 confirmed leaves) for all eight registration methods across 14 held-out plants.``
 
 ## Image provenance and correspondence
 
@@ -88,4 +96,4 @@ The data include plant IDs, acquisition dates, frame indices, time records, and 
 
 The data are publicly accessible through this [GitHub repository](https://github.com/doudou1314520/RGB-and-thermal-infrared-registered-image-dataset-of-apple-seedlings). Image and point-cloud files are stored using Git LFS. Clone the repository with Git and Git LFS installed, then run `git lfs pull` to retrieve the complete data files.
 
-The code is under active development and continuous optimization. To request the source code, please contact [doudouut872h@gmail.com](mailto:doudouut872h@gmail.com).
+The code is under active development and continuous optimization. Complete source code, frozen foreground masks, landmark and leaf-contour annotations, method configuration files, and evaluation scripts required for full computational replication are not yet publicly posted in this repository; to request them, please contact [doudouut872h@gmail.com](mailto:doudouut872h@gmail.com).
