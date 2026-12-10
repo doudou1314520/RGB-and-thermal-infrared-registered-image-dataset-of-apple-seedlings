@@ -8,7 +8,7 @@ This repository provides sample data and supplementary tables for the study on p
 - `supplementary/`:
   - [Supplementary Table S1](supplementary/Supplementary_Table_S1.xlsx): 210 paired reference temperature records across 14 held-out plants.
   - [Supplementary Table S2](supplementary/Supplementary_Table_S2.docx): Per-plant sampled-leaf Dice scores across eight methods (14 plants).
-- `samples.csv` & `checksums.sha256`: Sample inventory and SHA-256 checksums.
+- `samples.csv`: Sample inventory.
 
 ## Download
 
