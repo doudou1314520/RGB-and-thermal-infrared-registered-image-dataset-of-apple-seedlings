@@ -18,15 +18,15 @@ samples/2026-07-13/<plant_id>/
     point_cloud_metadata.json
 samples.csv                    Plant-level inventory and point counts
 supplementary/
-  Supplementary_Table_S1_COMPAG-D-26-09565R1.xlsx   Paired reference temperature records (210 locations)
-  Supplementary_Tables_S2_COMPAG-D-26-09565R1.docx  Plant-level sampled-leaf Dice for eight methods (14 plants)
+  Supplementary_Table_S1.xlsx   Paired reference temperature records (210 locations)
+  Supplementary_Table_S2.docx  Plant-level sampled-leaf Dice for eight methods (14 plants)
 checksums.sha256               SHA-256 checksums for released files
 `
 
 ### Supplementary tables
 
-- [Supplementary Table S1](supplementary/Supplementary_Table_S1_COMPAG-D-26-09565R1.xlsx): Complete 210 paired reference temperature measurements and TCLW predictions across 14 held-out plants (42 image pairs).
-- [Supplementary Table S2](supplementary/Supplementary_Tables_S2_COMPAG-D-26-09565R1.docx): Per-plant sampled-leaf Dice scores and valid/candidate leaf counts (80/84 confirmed leaves) for all eight registration methods across 14 held-out plants.``
+- [Supplementary Table S1](supplementary/Supplementary_Table_S1.xlsx): Complete 210 paired reference temperature measurements and TCLW predictions across 14 held-out plants (42 image pairs).
+- [Supplementary Table S2](supplementary/Supplementary_Table_S2.docx): Per-plant sampled-leaf Dice scores and valid/candidate leaf counts (80/84 confirmed leaves) for all eight registration methods across 14 held-out plants.``
 
 ## Image provenance and correspondence
 
